@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head><meta charset="UTF-8"><title>تعيين الشعار</title></head>
+<body style="font-family:Cairo,sans-serif;background:#050810;color:#eef2ff;display:flex;align-items:center;justify-content:center;min-height:100vh;">
+<div style="text-align:center;padding:2rem;">
+  <h1 style="color:#00e5ff;">🔧 تعيين شعار المتجر</h1>
+  <p style="color:#6b7fa3;margin:1rem 0;">انقر الزر لحفظ الشعار في localStorage</p>
+  <button onclick="setLogo()" style="padding:1rem 2rem;background:linear-gradient(135deg,#00b4d8,#00e5ff);color:#000;border:none;border-radius:999px;font-size:1.1rem;font-weight:800;cursor:pointer;">💾 حفظ الشعار</button>
+  <p id="status" style="margin-top:1rem;color:#39ff14;"></p>
+</div>
+<script>
+async function setLogo() {
+  const btn = document.querySelector('button');
+  btn.disabled = true; btn.textContent = '⏳ جاري التحميل…';
+  try {
+    const resp = await fetch('logo.png');
+    const blob = await resp.blob();
+    const reader = new FileReader();
+    reader.onload = () => {
+      localStorage.setItem('mm_brand_logo_v1', reader.result);
+      document.getElementById('status').textContent = '✅ تم حفظ الشعار! افتح admin.html باش تشوف النتيجة.';
+      btn.textContent = '✅ تم الحفظ';
+    };
+    reader.readAsDataURL(blob);
+  } catch(e) {
+    document.getElementById('status').textContent = '❌ خطأ: ' + e.message;
+    btn.disabled = false; btn.textContent = '💾 حفظ الشعار';
+  }
+}
+</script>
+</body>
+</html>

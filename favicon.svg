@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bgF" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0b1630"/><stop offset="100%" stop-color="#050810"/></linearGradient>
+    <linearGradient id="gF" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00e5ff"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+    <filter id="nF"><feGaussianBlur stdDeviation="1" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bgF)" stroke="url(#gF)" stroke-width="1.8"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="rgba(0,229,255,.08)" stroke-width="1"/>
+  <path d="M18 38 L18 28 Q18 22 24 22 L28 22 L32 18 L36 22 L40 22 Q46 22 46 28 L46 38 Q46 44 40 44 Q36 44 33 40 L32 38 L31 40 Q28 44 24 44 Q18 44 18 38Z" fill="rgba(0,229,255,.08)" stroke="rgba(0,229,255,.25)" stroke-width="1.2"/>
+  <circle cx="26" cy="32" r="2.5" fill="#00e5ff" filter="url(#nF)"/>
+  <circle cx="38" cy="32" r="2.5" fill="#7c3aed" filter="url(#nF)"/>
+  <rect x="30" y="29" width="4" height="6" rx="1" fill="rgba(0,229,255,.3)"/>
+  <text x="32" y="56" text-anchor="middle" font-family="Orbitron,sans-serif" font-weight="900" font-size="7" fill="url(#gF)" letter-spacing=".5">MM</text>
+</svg>

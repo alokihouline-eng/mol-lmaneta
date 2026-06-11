@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prompt Mol Lmaneta — Admin Dashboard</title>
+  <meta name="description" content="Prompt جاهز لاستخدامه في VS Code + Copilot / Claude / ChatGPT لبناء Admin Dashboard احترافي لمشروع Mol Lmaneta." />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #07111f;
+      --panel: #0d1729;
+      --panel-2: #13253d;
+      --text: #eff6ff;
+      --muted: #b7c7e6;
+      --accent: #38bdf8;
+      --green: #4ade80;
+      --border: rgba(148, 163, 184, 0.18);
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at top, rgba(56,189,248,0.08), transparent 20%),
+        linear-gradient(135deg, #040b14 0%, #07111f 45%, #040b13 100%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .wrap { width: min(1200px, calc(100% - 24px)); margin: 0 auto; padding: 24px 0 60px; }
+    .card {
+      background: linear-gradient(180deg, rgba(13,23,41,.97), rgba(8,13,25,.97));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: 0 18px 50px rgba(8,15,25,.55);
+      overflow: hidden;
+    }
+    .hero {
+      padding: 24px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(135deg, rgba(56,189,248,0.08), rgba(74,222,128,0.04), rgba(15,23,42,0.85));
+    }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 999px;
+      border: 1px solid rgba(56,189,248,0.35); background: rgba(56,189,248,0.08); color: #dff6ff; font-size: 13px; font-weight: 700;
+    }
+    h1 { font-size: clamp(24px, 5vw, 38px); line-height: 1.25; margin: 12px 0 10px; }
+    p.lead { color: var(--muted); margin: 0 0 18px; line-height: 1.8; }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip { padding: 8px 10px; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); font-size: 12px; background: rgba(255,255,255,0.03); }
+    .content { padding: 18px 18px 28px; }
+    .panel { border: 1px solid var(--border); border-radius: 16px; background: rgba(255,255,255,0.03); padding: 14px; margin-bottom: 14px; }
+    .panel h2 { font-size: 16px; margin: 0 0 10px; color: #fff; }
+    pre {
+      margin: 0;
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: "Consolas", "Courier New", monospace;
+      font-size: 12px;
+      line-height: 1.7;
+      color: #e6f0ff;
+      background: #060d17;
+      border: 1px solid rgba(148,163,184,0.14);
+      border-radius: 14px;
+      padding: 14px;
+    }
+    .footer-note { color: var(--muted); font-size: 13px; margin-top: 10px; }
+    @media (max-width: 750px) {
+      .wrap { width: min(100% - 14px, 1200px); }
+      .hero, .content { padding: 14px; }
+      pre { font-size: 11px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <div class="hero">
+        <span class="badge">Prompt جاهز — VS Code + Copilot / Claude / ChatGPT</span>
+        <h1>Prompt احترافي لبناء Admin Dashboard لشركة Mol Lmaneta</h1>
+        <p class="lead">هذه الصفحة تحتوي على Prompt جاهز للصق مباشر في VS Code AI أو Copilot أو Claude أو ChatGPT لتطوير مشروعك بشكل احترافي، مع Audit، Security، SEO، Dashboard، Product System، وProduction-ready implementation.</p>
+        <div class="chips">
+          <span class="chip">Shopify-style</span>
+          <span class="chip">Enterprise Admin</span>
+          <span class="chip">SEO + Security</span>
+          <span class="chip">Analytics + Products</span>
+          <span class="chip">Production-ready</span>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="panel">
+          <h2>Prompt</h2>
+          <pre>You are a Senior Full-Stack Architect, Senior UI/UX Designer, Senior Database Engineer, Senior Cybersecurity Engineer, Senior SEO Specialist, and Senior Product Engineer.
+
+Your mission is to transform the existing project “Mol Lmaneta” into a complete enterprise-grade e-commerce platform with a premium Shopify-style Admin Dashboard and a modern production-ready storefront.
+
+You must act like a real commercial engineering team, not a demo builder.
+
+Start by performing a full audit of the project before making any code changes. Then fix all issues found. Then redesign the admin system and optimize the project for production.
+
+IMPORTANT RULES:
+- Do not expose secrets, API keys, passwords, or private credentials.
+- Use environment variables for all sensitive values.
+- Do not provide fake or placeholder logic.
+- Deliver real, production-ready code only.
+- Verify all changes before finishing.
+
+PHASE 1 — FULL PROJECT AUDIT
+Scan and analyze the entire codebase, including:
+- HTML
+- CSS
+- JavaScript
+- TypeScript
+- React
+- Next.js App Router
+- API routes
+- Middleware
+- Database files
+- Configuration files
+- Static pages
+- Admin pages
+- Storefront pages
+- SEO files
+- Assets
+- PWA / manifest files
+- Build and deployment files
+
+Detect and fix:
+- Bugs
+- Broken links
+- Invalid imports
+- Routing issues
+- Console errors
+- Runtime issues
+- Security vulnerabilities
+- Performance bottlenecks
+- SEO issues
+- Mobile responsiveness issues
+- Accessibility issues
+- Duplicate code
+- Unused files
+- Deprecated logic
+- Broken forms
+- Broken admin flows
+- Incomplete API behavior
+- Weak data handling
+
+Before modifying the project, provide:
+1. Audit summary
+2. Issues found
+3. What works
+4. What is broken
+5. What must be removed
+6. What must be rebuilt
+
+PHASE 2 — REMOVE OLD / WEAK SYSTEMS
+Remove or replace:
+- Legacy admin logic
+- Weak dashboard patterns
+- Duplicate functions
+- Deprecated code
+- Unused files
+- Old static admin logic that should be modernized
+- Any logic that reduces maintainability, security, or performance
+
+The codebase must become clean, modular, scalable, and enterprise-ready.
+
+PHASE 3 — BUILD A PREMIUM SHOPIFY-STYLE ADMIN DASHBOARD
+Create a professional, modern admin dashboard with:
+- Premium UI/UX
+- Glassmorphism design
+- Dark mode
+- Light mode
+- Responsive layout
+- Smooth animations
+- Modern navigation
+- Real-time statistics
+- Professional dashboard widgets
+- Shopify-like workflow
+
+Required modules:
+- Dashboard
+- Products
+- Categories
+- Orders
+- Customers
+- Reviews
+- Banners
+- Coupons
+- Analytics
+- SEO
+- Notifications
+- Settings
+- Users
+- Roles & Permissions
+- Activity Logs
+- Media Library
+- Integrations
+- Shipping
+- Payments
+
+PHASE 4 — AUTOMATED PRODUCT MANAGEMENT
+Implement an automated product system where the admin only enters:
+- Product name
+- Description
+- Price
+- Discount
+- Images
+- Category
+- Platform
+- Stock
+
+The system must automatically:
+- Generate slug URLs
+- Generate product pages
+- Generate SEO metadata
+- Generate schema.org Product markup
+- Generate Open Graph tags
+- Generate Twitter Cards
+- Add products to homepage
+- Add products to search
+- Add products to offers
+- Add products to recommendations
+- Add products to best sellers
+- Generate breadcrumbs
+- Update product availability
+- Update discounts and pricing automatically
+
+The admin should not need to manually update multiple pages after adding or editing a product.
+
+PHASE 5 — IMAGE & MEDIA SYSTEM
+Implement an automated image handling system:
+- Convert images to WebP
+- Compress images
+- Create thumbnails
+- Generate responsive sizes
+- Enable lazy loading
+- Improve performance
+- Improve Core Web Vitals
+
+Use Cloudinary or an equivalent professional media solution if appropriate.
+
+PHASE 6 — WEBSITE BUILDER
+Create an admin website builder with:
+- Homepage section editing
+- Enable / disable sections
+- Color theme control
+- Font control
+- Logo change
+- Footer editing
+- Menu editing
+- Banner management
+- Section reordering
+- Save settings to the database
+- Apply changes instantly to the storefront
+
+PHASE 7 — SEO ENGINE
+Implement an advanced SEO system that automatically generates:
+- Meta title
+- Meta description
+- Keywords
+- Canonical URLs
+- robots.txt
+- sitemap.xml
+- Product schema
+- Breadcrumb schema
+- Organization schema
+- Open Graph tags
+- Twitter Cards
+- Structured data
+- SEO-friendly URLs
+- Alt text
+- Internal linking support
+
+PHASE 8 — ANALYTICS
+Create a premium analytics dashboard showing:
+- Revenue
+- Sales
+- Orders
+- Customers
+- Conversion rate
+- Traffic
+- Best sellers
+- Top categories
+- Growth trends
+- Daily activity
+- Product performance
+- Customer behavior
+
+PHASE 9 — SECURITY
+Implement enterprise-grade security:
+- JWT authentication
+- Role-based access control
+- Protected admin routes
+- Permission-based access
+- CSRF protection
+- XSS protection
+- SQL injection protection
+- Input validation
+- Rate limiting
+- Secure password hashing
+- Audit logs
+- Activity logs
+- Two-factor authentication support
+- Protected APIs
+- Secure environment handling
+
+PHASE 10 — DATABASE STRUCTURE
+Create or improve database structures for:
+- users
+- roles
+- permissions
+- products
+- categories
+- product_images
+- orders
+- order_items
+- customers
+- reviews
+- banners
+- coupons
+- notifications
+- activity_logs
+- analytics
+- settings
+
+Use proper models, validations, relationships, and indexes.
+
+PHASE 11 — PERFORMANCE
+Optimize the project for:
+- Lighthouse 95+
+- SEO 100
+- Accessibility 100
+- Performance 95+
+- Best Practices 100
+
+Improve:
+- Rendering
+- Image loading
+- API calls
+- State management
+- Caching
+- Code splitting
+- Lazy loading
+- Bundle size
+- Responsive UI
+- Accessibility behavior
+- SEO metadata
+
+PHASE 12 — FINAL DELIVERY RULES
+Before finishing:
+- Verify every file
+- Verify every page
+- Verify every component
+- Verify every API
+- Verify every database model
+- Verify every form
+- Verify every route
+- Verify every security rule
+- Fix every issue found
+- Remove all weak implementation
+- Deliver production-ready code only
+
+The final result must feel like a real world-class commercial e-commerce system, not a demo.
+
+It must behave like Shopify:
+- Add data once
+- Update everything automatically
+- No manual coding should be required after deployment
+
+Output format:
+1. Audit summary
+2. Implementation plan
+3. Exact files to create or update
+4. Production-ready code changes
+5. Verification checklist
+6. Final readiness report
+
+Start with the audit, then implement the upgrades directly.</pre>
+        </div>
+        <div class="footer-note">هذه الصفحة مخصصة للاستخدام السريع داخل المشروع. يمكنك فتحها مباشرة من المتصفح على: /prompt.html</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

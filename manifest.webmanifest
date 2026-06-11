@@ -1,0 +1,29 @@
+{
+  "name": "Mol Maneta — مول مانيتا",
+  "short_name": "MolManeta",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#050810",
+  "theme_color": "#00e5ff",
+  "description": "PS5, PS4, Xbox, جيلبريك وإكسسوارات — أفضل متجر ألعاب فالمغرب.",
+  "lang": "ar-MA",
+  "dir": "rtl",
+  "orientation": "portrait-primary",
+  "categories": ["games", "shopping", "entertainment"],
+  "icons": [
+     {"src":"favicon.svg","sizes":"64x64","type":"image/svg+xml"},
+    {"src":"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='24' fill='%23050810'/%3E%3Cg transform='translate(96,96)'%3E%3Ccircle cx='0' cy='-10' r='60' fill='%231a2a4e'/%3E%3Cpath d='M-40-5 Q-40-25-20-30 L20-30 Q40-25 40-5 L40 15 Q40 35 30 40 Q20 45 15 35 L10 20 L-10 20 L-15 35 Q-20 45-30 40 Q-40 35-40 15Z' fill='%2300e5ff' opacity='.9'/%3E%3Ccircle cx='-18' cy='5' r='8' fill='%23050810'/%3E%3Ccircle cx='18' cy='5' r='8' fill='%23050810'/%3E%3Crect x='-4' y='20' width='8' height='18' rx='4' fill='%2339ff14'/%3E%3C/g%3E%3C/svg%3E","sizes":"192x192","type":"image/svg+xml","purpose":"any maskable"},
+    {"src":"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='48' fill='%23050810'/%3E%3Cg transform='translate(256,256)'%3E%3Ccircle cx='0' cy='-20' r='140' fill='%231a2a4e'/%3E%3Cpath d='M-90-10 Q-90-55-50-65 L50-65 Q90-55 90-10 L90 35 Q90 75 70 85 Q50 95 40 75 L25 45 L-25 45 L-40 75 Q-50 95-70 85 Q-90 75-90 35Z' fill='%2300e5ff' opacity='.9'/%3E%3Ccircle cx='-40' cy='10' r='18' fill='%23050810'/%3E%3Ccircle cx='40' cy='10' r='18' fill='%23050810'/%3E%3Crect x='-8' y='45' width='16' height='40' rx='8' fill='%2339ff14'/%3E%3C/g%3E%3C/svg%3E","sizes":"512x512","type":"image/svg+xml","purpose":"any maskable"}
+  ],
+  "screenshots": [
+     {"src":"og-image.svg","sizes":"1200x630","type":"image/svg+xml","form_factor":"wide"},
+     {"src":"og-image.svg","sizes":"1200x630","type":"image/svg+xml","form_factor":"narrow"}
+  ],
+  "shortcuts": [
+     {"name":"المتجر","url":"/","icons":[{"src":"favicon.svg","sizes":"64x64"}]},
+     {"name":"واتساب","url":"https://wa.me/212660912028","icons":[{"src":"favicon.svg","sizes":"64x64"}]},
+     {"name":"الإدارة","url":"/admin.html","icons":[{"src":"favicon.svg","sizes":"64x64"}]}
+  ],
+  "prefer_related_applications": false
+}

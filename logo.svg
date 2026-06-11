@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="lgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1630"/>
+      <stop offset="100%" stop-color="#050810"/>
+    </linearGradient>
+    <linearGradient id="lgMM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="50%" stop-color="#39ff14"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="lgBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <filter id="neon">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Base diamond shape -->
+  <rect x="10" y="10" width="180" height="180" rx="30" fill="url(#lgBg)" stroke="url(#lgBorder)" stroke-width="2.5"/>
+  <!-- Inner diamond -->
+  <polygon points="100,24 176,68 176,132 100,176 24,132 24,68" fill="rgba(0,229,255,.03)" stroke="rgba(0,229,255,.15)" stroke-width="1.2"/>
+  <!-- Hexagon grid pattern inside -->
+  <g opacity="0.06" fill="none" stroke="#00e5ff" stroke-width="0.6">
+    <polygon points="100,45 130,60 130,90 100,105 70,90 70,60"/>
+    <polygon points="100,95 130,110 130,140 100,155 70,140 70,110"/>
+  </g>
+  <!-- M letter (left) -->
+  <path d="M45 130 L45 75 L65 75 L80 100 L95 75 L105 75 L105 130 L90 130 L90 98 L77 120 L65 98 L65 130 Z" fill="url(#lgMM)" filter="url(#neon)"/>
+  <!-- M letter (right) -->
+  <path d="M95 130 L95 75 L115 75 L130 100 L145 75 L155 75 L155 130 L140 130 L140 98 L127 120 L115 98 L115 130 Z" fill="url(#lgMM)" filter="url(#neon)"/>
+  <!-- Accent dot -->
+  <circle cx="100" cy="160" r="4" fill="#00e5ff" filter="url(#glow)" opacity="0.6"/>
+  <!-- Corner decorations -->
+  <g fill="#00e5ff" opacity="0.1">
+    <circle cx="24" cy="24" r="2"/><circle cx="32" cy="24" r="2"/><circle cx="40" cy="24" r="2"/>
+    <circle cx="24" cy="32" r="2"/><circle cx="24" cy="40" r="2"/>
+    <circle cx="160" cy="160" r="2"/><circle cx="168" cy="160" r="2"/><circle cx="176" cy="160" r="2"/>
+    <circle cx="160" cy="168" r="2"/><circle cx="160" cy="176" r="2"/>
+  </g>
+</svg>
